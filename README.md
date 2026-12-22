@@ -262,7 +262,7 @@ The following features can be added in future versions:
 
 ## 👩‍💻 15. Developer
 
-**Developed as a Final-Year BCA Deep Learning Project.**
+**Developed as a Deep Learning Project.**
 
 Project Name: ParkSmart
 
