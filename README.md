@@ -83,7 +83,7 @@ It is used to train and evaluate the CNN model.
 
 Dataset reference:
 
-https://cnrpark.it/
+"C:\Users\SUMAN SETH\Downloads\CNRPark-Patches-150x150"
 
 ## 🧠 7. Deep Learning Model Architecture
 
