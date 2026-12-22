@@ -275,7 +275,7 @@ Dataset usage and redistribution are subject to the original dataset's terms and
 <p align="center">
   <h2 align="center">🚘 PARKSMART AI</h2>
   <h3 align="center">SMART PARKING • SMARTER FUTURE</h3>
-  <p align="center">Thank you for visiting our project! ❤️</p>
+  <p align="center">Thank you for visiting my project! ❤️</p>
 </p>
 
 <p align="center">
