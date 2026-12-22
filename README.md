@@ -1,15 +1,15 @@
 # 🚘 ParkSmart: AI-Based Smart Parking Space Detection
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Deep%20Learning-blueviolet?style=for-the-badge](https://img.shields.io/badge/Project-Deep%20Learning-blueviolet?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Domain-AI%20%26%20Computer%20Vision-blue?style=for-the-badge](https://img.shields.io/badge/Domain-AI%20%26%20Computer%20Vision-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge](https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Framework-TensorFlow-orange?style=for-the-badge](https://img.shields.io/badge/Framework-TensorFlow-orange?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Deep%20Learning-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Domain-AI%20%26%20Computer%20Vision-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Framework-TensorFlow-orange?style=for-the-badge" />
+</p>
 
-\<p align="center">
-&#x20; \<b>An Intelligent Parking Space Detection System Powered by Deep Learning and Computer Vision.\</b>
-\</p>
+<p align="center">
+  <b>An Intelligent Parking Space Detection System Powered by Deep Learning and Computer Vision.</b>
+</p>
 
 ---
 
@@ -43,30 +43,30 @@ Traditional parking systems often require manual monitoring, which can lead to i
 
 ## ✨ 4. Key Features
 
-| Feature                | Description                                                         |
-| ---------------------- | ------------------------------------------------------------------- |
-| Image Classification   | Classifies parking spaces as FREE or BUSY.                          |
-| CNN Model              | Uses a Convolutional Neural Network for image recognition.          |
-| Image Processing       | Processes images using OpenCV.                                      |
-| Parking Visualization  | Displays parking-space status using colored rectangles.             |
-| Availability Counting  | Calculates available and occupied spaces.                           |
+| Feature | Description |
+|---|---|
+| Image Classification | Classifies parking spaces as FREE or BUSY. |
+| CNN Model | Uses a Convolutional Neural Network for image recognition. |
+| Image Processing | Processes parking images using OpenCV. |
+| Parking Visualization | Displays parking-space status using colored rectangles. |
+| Availability Counting | Calculates available and occupied spaces. |
 | Performance Evaluation | Evaluates the model using accuracy, precision, recall and F1-score. |
-| Confusion Matrix       | Visualizes classification performance.                              |
+| Confusion Matrix | Visualizes classification performance. |
 
 ## 🛠️ 5. Technologies Used
 
-| Technology       | Purpose                                |
-| ---------------- | -------------------------------------- |
-| Python           | Primary programming language           |
-| TensorFlow       | Deep Learning framework                |
-| Keras            | CNN model development                  |
-| CNN              | Parking-space image classification     |
-| OpenCV           | Image processing                       |
-| NumPy            | Numerical operations                   |
-| Pandas           | Data organization                      |
-| Matplotlib       | Data visualization                     |
-| Scikit-learn     | Dataset splitting and model evaluation |
-| Jupyter Notebook | Development environment                |
+| Technology | Purpose |
+|---|---|
+| Python | Primary programming language |
+| TensorFlow | Deep Learning framework |
+| Keras | CNN model development |
+| CNN | Parking-space image classification |
+| OpenCV | Image processing |
+| NumPy | Numerical operations |
+| Pandas | Data organization |
+| Matplotlib | Data visualization |
+| Scikit-learn | Dataset splitting and model evaluation |
+| Jupyter Notebook | Development environment |
 
 ## 📂 6. Dataset Information
 
@@ -83,7 +83,7 @@ It is used to train and evaluate the CNN model.
 
 Dataset reference:
 
-[https://cnrpark.it/](https://cnrpark.it/)
+https://cnrpark.it/
 
 ## 🧠 7. Deep Learning Model Architecture
 
@@ -166,6 +166,11 @@ ParkSmart/
 │   ├── parking1.jpg
 │   └── parking_lot.jpg
 │
+├── screenshots/
+│   ├── training_performance.png
+│   ├── confusion_matrix.png
+│   └── parking_detection.png
+│
 ├── results/
 │
 ├── ParkSmart.ipynb
@@ -207,23 +212,28 @@ jupyter notebook
 
 Open `ParkSmart.ipynb` and execute the notebook cells in sequential order.
 
-## 📊 11. Expected Output
+## 📊 11. Project Results and Visualizations
 
-The system classifies parking-space images into two categories:
+### 11.1 CNN Training Performance
 
-| Parking Status | Visualization      |
-| -------------- | ------------------ |
-| 🟢 FREE        | Green bounding box |
-| 🔴 BUSY        | Red bounding box   |
+The following graph represents the training and validation accuracy and loss of the ParkSmart CNN model.
 
-The final parking detection output displays:
+![CNN Training Performance](screenshots/training_performance.png)
 
-- Total parking spaces.
-- Number of available spaces.
-- Number of occupied spaces.
-- Parking availability percentage.
+### 11.2 Confusion Matrix
 
-*Actual output and model performance will depend on the trained model and test images.*
+The confusion matrix illustrates the classification performance of the CNN model in identifying FREE and BUSY parking spaces.
+
+![Confusion Matrix](screenshots/confusion_matrix.png)
+
+### 11.3 Smart Parking Detection Output
+
+The final system visually identifies available and occupied parking spaces using colored bounding boxes.
+
+- 🟢 Green: Available parking space.
+- 🔴 Red: Occupied parking space.
+
+![ParkSmart Parking Detection](screenshots/parking_detection.png)
 
 ## 🔮 12. Future Enhancements
 
@@ -242,40 +252,32 @@ The following features can be added in future versions:
 - Shopping malls
 - Hospitals
 - Airports
-- Colleges and universities
 - Office buildings
 - Public parking areas
 - Smart city infrastructure
 
-## 🎓 14. Academic Information
+## 👩‍💻 14. Project Developer
 
-| Detail                  | Information                                       |
-| ----------------------- | ------------------------------------------------- |
-| Project Title           | ParkSmart: AI-Based Smart Parking Space Detection |
-| Project Domain          | Artificial Intelligence and Computer Vision       |
-| Project Type            | Deep Learning                                     |
-| Programming Language    | Python                                            |
-| Development Environment | Jupyter Notebook                                  |
-| Model                   | Convolutional Neural Network (CNN)                |
-| Dataset                 | CNRPark+EXT                                       |
-| Framework               | TensorFlow and Keras                              |
+**ParkSmart: AI-Based Smart Parking Space Detection**
 
-## 👩‍💻 15. Developer
+Developed using Python, TensorFlow, CNN and OpenCV.
 
-**Developed as a Deep Learning Project.**
+**Project Vision:** Using Artificial Intelligence and Deep Learning to make parking management smarter, faster and more efficient.
 
-Project Name: ParkSmart
+## 📜 15. License
 
-**Objective:** Applying Artificial Intelligence and Deep Learning to solve real-world parking management challenges.
-
-## 📜 16. License
-
-This project is developed for academic and educational purposes.
+This project is developed for personal learning, experimentation and portfolio purposes.
 
 Dataset usage and redistribution are subject to the original dataset's terms and conditions.
 
 ---
 
-\<p align="center">   \<h2 align="center">🚘 PARKSMART AI\</h2>   \<h3 align="center">SMART PARKING • SMARTER FUTURE\</h3>   \<p align="center">     Thank you for visiting our project! ❤️   \</p> \</p>
+<p align="center">
+  <h2 align="center">🚘 PARKSMART AI</h2>
+  <h3 align="center">SMART PARKING • SMARTER FUTURE</h3>
+  <p align="center">Thank you for visiting our project! ❤️</p>
+</p>
 
-\<p align="center">   ⭐ If you find this project interesting, consider giving it a star! \</p>
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
