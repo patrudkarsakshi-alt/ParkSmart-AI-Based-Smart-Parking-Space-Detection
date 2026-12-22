@@ -218,13 +218,14 @@ Open `ParkSmart.ipynb` and execute the notebook cells in sequential order.
 
 The following graph represents the training and validation accuracy and loss of the ParkSmart CNN model.
 
-![CNN Training Performance](screenshots/training_performance.png)
+<img width="1251" height="505" alt="image" src="https://github.com/user-attachments/assets/993a5d8a-90d1-48f0-a094-8c06f1f98790" />
 
 ### 11.2 Confusion Matrix
 
 The confusion matrix illustrates the classification performance of the CNN model in identifying FREE and BUSY parking spaces.
 
-![Confusion Matrix](screenshots/confusion_matrix.png)
+<img width="686" height="522" alt="image" src="https://github.com/user-attachments/assets/20ef2189-f165-4bf9-bd09-a68595926a0c" />
+
 
 ### 11.3 Smart Parking Detection Output
 
@@ -233,7 +234,7 @@ The final system visually identifies available and occupied parking spaces using
 - 🟢 Green: Available parking space.
 - 🔴 Red: Occupied parking space.
 
-![ParkSmart Parking Detection](screenshots/parking_detection.png)
+<img width="1255" height="731" alt="image" src="https://github.com/user-attachments/assets/d93e00e5-c3a7-416a-a571-6c4db83bd85a" />
 
 ## 🔮 12. Future Enhancements
 
